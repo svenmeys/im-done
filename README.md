@@ -12,14 +12,7 @@ Whatever you type back goes into your commit history. Permanently.
 
 ## Install
 
-Copy `ownership.md` into your AI tool's rules directory:
-
-| Tool                 | Path                           |
-| -------------------- | ------------------------------ |
-| Claude Code          | `.claude/rules/ownership.md`   |
-| Claude Code (global) | `~/.claude/rules/ownership.md` |
-| Codex                | `.codex/rules/ownership.md`    |
-| Cursor               | `.cursor/rules/ownership.mdc`  |
+Add `ownership.md` to your AI coding tool's rules, wherever your tool reads instructions from (`AGENTS.md`, `.claude/rules/`, `.cursor/rules/`, etc).
 
 Or just tell your AI assistant to install it for you.
 
